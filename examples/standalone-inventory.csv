@@ -1,0 +1,4 @@
+schema_version,asset_id,service,owner,vendor,key_exchange,key_exchange_evidence,observed_on
+1,partner-gateway,Partner settlement gateway,Payments team,Example Custodian,,,
+1,staff-access,Staff sign-in,Identity team,Example Identity,X25519,lab-record-017,2026-01-15
+1,records-archive,Archived records,,,,,

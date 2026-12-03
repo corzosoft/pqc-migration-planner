@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pqc-migration-planner"
+version = "0.1.0"
+description = "Prioritize post-quantum migration work using inventory evidence and business context."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [{name = "Corzosoft"}]
+dependencies = []
+
+[project.scripts]
+pqc-plan = "pqc_planner.cli:main"
+
+[project.urls]
+Repository = "https://github.com/corzosoft/pqc-migration-planner"
+
+[tool.setuptools.packages.find]
+where = ["src"]

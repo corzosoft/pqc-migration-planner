@@ -1,0 +1,3 @@
+asset_id,criticality,confidentiality_years,vendor_status,change_window
+partner-gateway,high,10,unresponsive,
+staff-access,low,2,ready,2027-02-15
